@@ -1,6 +1,6 @@
 # Microsoft.Agents.AI.AgentHooks: Console Demo
 
-A presentation-ready C# console demo of the NuGet package
+C# console demo of the NuGet package
 [Microsoft.Agents.AI.AgentHooks](https://www.nuget.org/packages/Microsoft.Agents.AI.AgentHooks/)
 (version `1.28.0-alpha.261106.1`, prerelease) for the
 [Microsoft Agent Framework](https://learn.microsoft.com/agent-framework/).
