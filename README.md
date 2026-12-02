@@ -65,7 +65,7 @@ guardrails that are:
 
 ## Run the demo
 
-Requires the .NET 10 SDK. At startup you choose the model behind the agent:
+Requires the .NET 11 SDK. At startup you choose the model behind the agent:
 
 1. **Scripted model**: offline and deterministic, no API key needed, behaves identically on stage every time.
 2. **Microsoft Foundry**: a real model deployed in your Foundry project (see [Using a real model](#using-a-real-model-microsoft-foundry)).
